@@ -45,7 +45,17 @@ Todo o código está aqui para quem quiser conferir. Quem preferir pode compilar
 
 ### Conferir se o arquivo é o original
 
-Compare o código **SHA256** que aparece na janela Sobre com o que está publicado na Release:
+SHA256 do `PainelPulso.exe` da versão atual (**1.5.1**):
+```
+5A289205BC5E6385A4A990350FB6712C0376251D338289456867CA43E8AD7ECB
+```
+
+Para conferir **sem abrir o painel**, rode no PowerShell, na pasta onde o arquivo foi baixado:
+```powershell
+Get-FileHash .\PainelPulso.exe
+```
+
+O mesmo código também aparece na janela **Sobre** do painel e no post de cada [Release](../../releases). Compare:
 - **Idêntico:** é exatamente o arquivo publicado.
 - **Diferente:** é outra versão do painel ou o arquivo foi modificado.
 
