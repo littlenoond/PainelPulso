@@ -6,8 +6,8 @@ Painel para Windows 10/11 com 4 ferramentas de manutenção, cada uma no seu car
 
 | Card | O que faz |
 |---|---|
-| **Limpar Cache do PC** | Apaga o cache de shaders da placa de vídeo (NVIDIA, AMD, Intel), do DirectX e da Steam. Fecha os launchers e pede confirmação antes de começar. Avisa quando o driver de vídeo mudou desde a última limpeza. |
-| **Verificar Processos** | Procura itens suspeitos na inicialização, tarefas agendadas, serviços, WMI, processos e extensões do navegador. **Só lê: não muda nada no sistema.** |
+| **Limpar Cache do PC** | Apaga o cache de shaders da placa de vídeo (NVIDIA, AMD, Intel), do DirectX e da Steam. Fecha os launchers e pede confirmação antes de começar. Avisa quando o driver de vídeo mudou desde a última limpeza. Opções: **Só simular** (mostra o que seria apagado, sem apagar) e **Criar ponto de restauração antes**. |
+| **Verificar Processos** | Procura itens suspeitos na inicialização, tarefas agendadas, serviços, WMI, processos e extensões do navegador. **Só lê: não muda nada no sistema.** Itens que você conhece podem ser marcados como **confiáveis**: deixam de ser apontados, a não ser que o arquivo deles mude depois. |
 | **Análise de Vírus** | Analisa o que você escolher, sem executar nada, aponta sinais suspeitos e confere no Windows Defender. O relatório fica na Área de Trabalho. |
 | **Limpar Cache do FiveM** | Acha o FiveM em qualquer disco, fecha o jogo e limpa cache, server-cache, logs e crashes. Mostra as pastas e pergunta antes de apagar. |
 
@@ -32,6 +32,16 @@ Na primeira partida depois da limpeza é normal ter um pouco de stutter, porque 
 O `.exe` não tem assinatura digital paga, por isso o Windows SmartScreen pode mostrar esse aviso. Clique em **Mais informações → Executar assim mesmo**.
 
 Se preferir não confiar no `.exe` baixado, compile você mesmo a partir do código. As instruções estão abaixo.
+
+### Alertas de antivírus (VirusTotal)
+
+Alguns antivírus que usam análise automática por "inteligência artificial" podem marcar o `.exe` como suspeito. Isso é **falso positivo**: o painel faz coisas que, vistas de fora, parecem com as de um programa malicioso:
+- pede administrador;
+- roda PowerShell por dentro;
+- fecha processos (launchers e o FiveM) e apaga pastas de cache;
+- lê pontos de inicialização do Windows e pastas de extensões do navegador, para procurar itens suspeitos.
+
+Todo o código está aqui para quem quiser conferir. Quem preferir pode compilar o próprio `.exe` (veja "Como compilar").
 
 ### Conferir se o arquivo é o original
 
