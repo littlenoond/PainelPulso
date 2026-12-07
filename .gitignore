@@ -1,0 +1,12 @@
+# O .exe vai na Release do GitHub, não no código
+*.exe
+*.pdb
+
+# Arquivos de teste e temporários
+teste/
+*.tmp
+*.log
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
