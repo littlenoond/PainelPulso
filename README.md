@@ -1,6 +1,26 @@
+<p align="center"><img src="docs/imagens/capa.png" alt="Painel Pulso: manutenção do PC" width="820"></p>
+
 # Painel Pulso
 
 Painel para Windows 10/11 com 4 ferramentas de manutenção, cada uma no seu card com barra de progresso. É um único `.exe`: os scripts vão dentro dele, então não há nada para instalar nem arquivos soltos.
+
+**[Baixar a versão mais recente](../../releases/latest)** · Windows 10 e 11 · grátis e de código aberto
+
+## Como é
+
+Os 4 cards ficam na mesma tela, com o registro do que está acontecendo embaixo.
+
+<p align="center"><img src="docs/imagens/painel.png" alt="Tela principal com os 4 cards" width="820"></p>
+
+Enquanto um card trabalha, a barra mostra o andamento e o botão **Parar** fica à mão. Os outros esperam a vez.
+
+<p align="center"><img src="docs/imagens/rodando.png" alt="Limpeza de cache em andamento" width="820"></p>
+
+Antes de fechar programas ou apagar qualquer coisa, ele pergunta.
+
+<p align="center"><img src="docs/imagens/pergunta.png" alt="Pergunta antes de limpar" width="500"></p>
+
+<sub>Imagens de demonstração: o andamento mostrado é um exemplo.</sub>
 
 ## O que cada card faz
 
@@ -75,6 +95,7 @@ Mudou algum script em `src\scripts` ou o código em `src`? Rode o `compilar.bat`
 src\            código do painel (C#, WinForms)
 src\scripts\    os 4 scripts PowerShell que vão dentro do .exe
 compilar.bat    gera o PainelPulso.exe
+docs\imagens\   imagens deste README
 ```
 
 ## Problemas e diagnóstico
